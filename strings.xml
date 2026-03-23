@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Google Ads Interstitial</string>
+    <string name="AppID">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="Interstitial_Ad_ID">ca-app-pub-3940256099942544/1033173712</string>
+</resources>
